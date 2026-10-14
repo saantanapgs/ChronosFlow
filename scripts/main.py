@@ -213,6 +213,7 @@ if __name__ == "__main__":
 
             folder_found = None
             for root, dirs, _ in os.walk(base_dir):
+                dirs.sort(reverse=True)
                 for folder in dirs:
                     if match_name(cleaned_name, folder):
                         folder_found = os.path.join(root, folder)
@@ -351,6 +352,7 @@ def processar_scan(driver, wait, logger, msg_queue=None):
 
         folder_found = None
         for root, dirs, _ in os.walk(base_dir):
+            dirs.sort(reverse=True)
             for folder in dirs:
                 if match_name(cleaned_name, folder):
                     folder_found = os.path.join(root, folder)

@@ -106,6 +106,7 @@ def chronos_with_retry(driver, wait, cleaned_name, final_name, destination_path,
 # Helpers internos
 def _find_folder(cleaned_name, base_dir, normalize_fn, match_name_fn):
     for root, dirs, _ in os.walk(base_dir):
+        dirs.sort(reverse=True)
         for folder in dirs:
             if match_name_fn(cleaned_name, folder):
                 return os.path.join(root, folder)
