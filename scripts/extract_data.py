@@ -26,6 +26,9 @@ def detect_file_type(file_content):
     
     elif "DECLARA" in file_start:
         return "TERMO_DECLARACAO"
+
+    elif "COMPROMISSO" in file_start:
+        return "TERMO_COMPROMISSO"
     
     elif re.search(r"MANDADO\s+DE\s+PRIS", file_start):
         return "MANDADO"
@@ -218,13 +221,50 @@ def extract_mandado(file_content):
 
     return "Mandado de prisão", name, "."
 
+def extract_termo_compromisso(file_content):
+    # Convertendo a data
+    months = {
+        "janeiro": "01", "fevereiro": "02", "marco": "03", "abril": "04", "maio": "05","junho": "06",
+        "julho": "07", "agosto": "08", "setembro": "09", "outubro": "10","novembro": "11", "dezembro": "12"
+    }
+
+    # Extraindo a data emitida no arquivo
+    date_match = re.search(
+        r"(\d{1,2})\s+de\s+([a-zç]+)\s+de\s+(\d{4})",
+        file_content.lower())
+    
+    date = date_match.group(0) if date_match else None
+
+    if date_match:
+        day, written_month,year = date_match.groups()
+        month = months.get(written_month, "00")
+        date = f"{day.zfill(2)}.{month}.{year}"
+    else:
+        date = "."
+
+    # Nome do monitorado
+    name_match = re.search(
+        r"EU[,\-]?\s*([A-Z\s]+)(?:FILH|$)",
+        file_content)
+    
+    name = name_match.group(1).strip() if name_match else None
+
+    if name:
+        name = name.split("FILH")[0].strip()
+
+    return "Termo de compromisso", name, date
+
+
 # MAIN FUNCTION
 def extract_data(file_content):
     doc_type = detect_file_type(file_content)
 
     if doc_type in ["TERMO_SUBSTITUICAO", "TERMO_DEVOLUCAO", "TERMO_DECLARACAO"]:
         return extract_termo(file_content)
-    
+
+    elif doc_type == "TERMO_COMPROMISSO":
+        return extract_termo_compromisso(file_content)  
+        
     elif doc_type == "RG":
         return extract_rg(file_content)
     
