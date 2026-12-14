@@ -7336,3 +7336,36 @@ I/O Error: Couldn't open file 'C:\Users\Cemep.sejuc\Documents\Cemep automatizati
 
 [26/11/2026 09:56:50] ERROR   — Erro em 'ALVARÁ DE SOLTURA - STEPHANIE MICHELE SANTOS DA SILVA - 23.11.2026.pdf': Chronos falhou após todas as tentativas.
 [26/11/2026 09:56:51] INFO    — Arquivo: B.O - CLAUDISTONE SANTOS - 16.11.2026.pdf | Nome: CLAUDISTONE SANTOS
+[14/12/2026 10:28:52] INFO    — Sistema iniciado
+[14/12/2026 10:31:32] INFO    — Sistema iniciado
+[14/12/2026 10:55:17] INFO    — Sistema iniciado
+[14/12/2026 10:55:37] INFO    — Modo SCAN iniciado
+[14/12/2026 10:55:37] INFO    — Arquivo: scan.pdf
+[14/12/2026 10:55:40] INFO    — Movido para MANUAL: C:\Users\Cemep.sejuc\Documents\Cemep automatization\MANUAL\scan (1).pdf
+[14/12/2026 10:55:40] INFO    — Arquivo: scan_20261124095920.pdf
+[14/12/2026 10:55:41] INFO    — Movido para MANUAL: C:\Users\Cemep.sejuc\Documents\Cemep automatization\MANUAL\scan_20261124095920 (1).pdf
+[14/12/2026 10:55:41] INFO    — Arquivo: scan_20261124105041.pdf
+[14/12/2026 10:55:44] INFO    — Movido para MANUAL: C:\Users\Cemep.sejuc\Documents\Cemep automatization\MANUAL\scan_20261124105041 (1).pdf
+[14/12/2026 10:55:44] INFO    — Arquivo: scan_20261124114400.pdf
+[14/12/2026 10:55:47] INFO    — Movido para MANUAL: C:\Users\Cemep.sejuc\Documents\Cemep automatization\MANUAL\scan_20261124114400 (1).pdf
+[14/12/2026 10:55:47] INFO    — Arquivo: scan_20261124114422.pdf
+[14/12/2026 10:59:55] INFO    — Sistema iniciado
+[14/12/2026 11:00:14] INFO    — Modo SCAN iniciado
+[14/12/2026 11:00:14] INFO    — Arquivo: scan (1).pdf
+[14/12/2026 11:00:17] INFO    — Movido para MANUAL: C:\Users\Cemep.sejuc\Documents\Cemep automatization\MANUAL\scan (1) (1)_1.pdf
+[14/12/2026 11:00:17] INFO    — Arquivo: scan_20261124105041 (1).pdf
+[14/12/2026 11:00:19] INFO    — Movido para MANUAL: C:\Users\Cemep.sejuc\Documents\Cemep automatization\MANUAL\scan_20261124105041 (1) (1)_1.pdf
+[14/12/2026 11:00:19] INFO    — Arquivo: SCAN_20261124_105906236_003.pdf
+[14/12/2026 11:00:22] INFO    — Movido para MANUAL: C:\Users\Cemep.sejuc\Documents\Cemep automatization\MANUAL\SCAN_20261124_105906236_003 (1)_1.pdf
+[14/12/2026 11:00:22] INFO    — Sistema encerrado
+[14/12/2026 11:24:16] INFO    — Arquivo: scan (1) (1)_1.pdf
+[14/12/2026 11:24:19] INFO    — Movido para MANUAL: C:\Users\Cemep.sejuc\Documents\Cemep automatization\MANUAL\scan (1) (1)_1 (1)_1.pdf
+[14/12/2026 11:24:19] INFO    — Arquivo: scan_20261124105041 (1) (1)_1.pdf
+[14/12/2026 11:24:22] INFO    — Movido para MANUAL: C:\Users\Cemep.sejuc\Documents\Cemep automatization\MANUAL\scan_20261124105041 (1) (1)_1 (1)_1.pdf
+[14/12/2026 11:24:22] INFO    — Arquivo: SCAN_20261124_105906236_003 (1)_1.pdf
+[14/12/2026 11:24:24] INFO    — Movido para MANUAL: C:\Users\Cemep.sejuc\Documents\Cemep automatization\MANUAL\SCAN_20261124_105906236_003 (1)_1 (1)_1.pdf
+[14/12/2026 11:30:23] INFO    — Arquivo: scan (1) (1)_1 (1)_1.pdf
+[14/12/2026 11:30:26] INFO    — Pasta encontrada: \\Servidor1\d\MONITORAMENTO\MONITORADOS - BD\ATIVOS\TERMOS DE COMPROMISSOS 2026\Matheus Andrade Cruz 24.11.2026
+[14/12/2026 11:30:26] INFO    — Arquivo movido: \\Servidor1\d\MONITORAMENTO\MONITORADOS - BD\ATIVOS\TERMOS DE COMPROMISSOS 2026\Matheus Andrade Cruz 24.11.2026\TERMO DE COMPROMISSO - MATHEUS ANDRADE CRUZ - 25.11.2026.pdf
+[14/12/2026 11:30:26] INFO    — Enviando para Chronos: TERMO DE COMPROMISSO - MATHEUS ANDRADE CRUZ - 25.11.2026.pdf
+[14/12/2026 11:30:26] DEBUG   — Chronos tentativa 1/3: TERMO DE COMPROMISSO - MATHEUS ANDRADE CRUZ - 25.11.2026.pdf

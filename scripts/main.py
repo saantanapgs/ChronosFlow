@@ -102,7 +102,7 @@ def match_name(name, folder):
 
 # Caminhos
 
-directory  = r"C:\Users\Cemep.sejuc\Documents\Cemep automatization\Scan_TESTE"
+directory  = r"C:\Users\Cemep.sejuc\Documents\Cemep automatization\MANUAL"
 manual_dir = r"C:\Users\Cemep.sejuc\Documents\Cemep automatization\MANUAL"
 base_dir   = r"\\Servidor1\d\MONITORAMENTO\MONITORADOS - BD\ATIVOS"
 
