@@ -7369,3 +7369,4 @@ I/O Error: Couldn't open file 'C:\Users\Cemep.sejuc\Documents\Cemep automatizati
 [14/12/2026 11:30:26] INFO    — Arquivo movido: \\Servidor1\d\MONITORAMENTO\MONITORADOS - BD\ATIVOS\TERMOS DE COMPROMISSOS 2026\Matheus Andrade Cruz 24.11.2026\TERMO DE COMPROMISSO - MATHEUS ANDRADE CRUZ - 25.11.2026.pdf
 [14/12/2026 11:30:26] INFO    — Enviando para Chronos: TERMO DE COMPROMISSO - MATHEUS ANDRADE CRUZ - 25.11.2026.pdf
 [14/12/2026 11:30:26] DEBUG   — Chronos tentativa 1/3: TERMO DE COMPROMISSO - MATHEUS ANDRADE CRUZ - 25.11.2026.pdf
+[14/12/2026 11:38:40] INFO    — Arquivo: scan_20261124105041 (1) (1)_1 (1)_1.pdf

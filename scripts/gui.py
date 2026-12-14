@@ -42,7 +42,7 @@ class UploadConfirmDialog(tk.Toplevel):
         pad = dict(padx=20, pady=8)
 
         tk.Label(self, text="Confirmar Upload", bg=BG, fg=FG,
-                 font=("Segoe UI", 13, "bold")).pack(**pad, pady=(20, 4))
+        font=("Segoe UI", 13, "bold")).pack(padx=20, pady=(20, 4))
 
         frame = tk.Frame(self, bg=SURFACE)
         frame.pack(padx=20, pady=8, fill="x")
